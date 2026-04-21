@@ -1,0 +1,13 @@
+{
+  "name": "telegram-file-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Minimal MCP server for sending Telegram documents and messages via Bot API",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  }
+}
